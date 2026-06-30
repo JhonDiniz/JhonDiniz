@@ -19,4 +19,4 @@ Solução premiada de automação industrial, utilizando CLP, inversor de frequ�
 
 ## 📫 Onde me encontrar
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](www.linkedin.com/in/jhonatanlopesdiniz)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jhonatanlopesdiniz)
